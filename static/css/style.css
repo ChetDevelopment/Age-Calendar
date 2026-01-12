@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.box {
+    background: #020617;
+    padding: 25px;
+    width: 360px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 255, 200, .2);
+}
+
+h2 {
+    text-align: center;
+    color: #22d3ee;
+}
+
+input,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    background: #22d3ee;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.calendar {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 3px;
+}
+
+.month {
+    width: 20px;
+    height: 20px;
+    background: #1e293b;
+}
+
+.month.lived {
+    background: #22d3ee;
+}
+
+small {
+    color: #94a3b8;
+}
